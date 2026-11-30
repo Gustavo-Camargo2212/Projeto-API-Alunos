@@ -1,0 +1,26 @@
+PROJETO DA API — CADASTRO DE ALUNOS
+Python, Django REST Framework e SQLite
+
+Requisito: Python 3.10 ou superior.
+Abra a pasta API no VS Code e execute no terminal PowerShell:
+
+python -m venv venv
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
+.\venv\Scripts\python.exe manage.py migrate
+.\venv\Scripts\python.exe manage.py loaddata alunos
+.\venv\Scripts\python.exe manage.py createsuperuser
+.\venv\Scripts\python.exe manage.py test
+.\venv\Scripts\python.exe manage.py runserver
+
+Alternativamente, execute .\iniciar.ps1 se a política do PowerShell permitir.
+O comando migrate cria o banco SQLite. O comando loaddata importa os quatro
+alunos de exemplo do roteiro. Para praticar o cadastro manual, pule loaddata
+e cadastre os alunos pelo painel administrativo.
+
+Endereços:
+http://127.0.0.1:8000/admin/
+http://127.0.0.1:8000/alunos/
+http://127.0.0.1:8000/alunos/?format=json
+
+A API permite listar, cadastrar, editar e excluir alunos.
+Projeto destinado exclusivamente ao desenvolvimento local.
